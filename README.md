@@ -102,7 +102,7 @@ Includes many-to-many relationships with associative tables.
 ## Running the Project
 **1. Clone the Repository**
 ```
-git clone https://github.com/rishika-2626/game-collection-and-achievement-tracker.git
+git clone https://github.com/mahathi17v/game-collection-and-achievement-tracker.git
 cd game-collection-and-achievement-tracker
 ```
 **How to Import the Database**
